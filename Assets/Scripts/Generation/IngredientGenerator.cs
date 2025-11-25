@@ -8,6 +8,11 @@ public class IngredientGenerator
     private List<Ingredient> allIngredients;
     private bool ibsMode;
 
+    [Header("Bias Multipliers")]
+    public float favouredMultiplier = 2f;
+    public float neutralMultiplier = 1f;
+    public float unfavouredMultiplier = 0.5f;
+
     public IngredientGenerator(List<Ingredient> ingredients, bool ibsMode)
     {
         this.allIngredients = ingredients ?? new List<Ingredient>();
@@ -34,9 +39,9 @@ public class IngredientGenerator
         {
             switch (ing.bias)
             {
-                case Bias.Favoured: return 2.0f;
-                case Bias.Neutral: return 1.0f;
-                case Bias.Unfavoured: return 0.5f;
+                case Bias.Favoured: return favouredMultiplier;
+                case Bias.Neutral: return neutralMultiplier;
+                case Bias.Unfavoured: return unfavouredMultiplier;
                 default: return 1.0f;
             }
         }

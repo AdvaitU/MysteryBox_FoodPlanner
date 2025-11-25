@@ -1,45 +1,50 @@
-id,displayName,slot,ibsSafe,price,bias,isHealthy,isStaple,imagePath,tags,nutrients,count,,,,,,,,,,
-rice_white,Rice (White),Carb,TRUE,0,Neutral,TRUE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
-rice_brown,Brown Rice,Carb,TRUE,0,Neutral,TRUE,FALSE,,wholegrain,starch,0,1,0,0,0,0,0,0,0,0,0
+id,displayName,slot,ibsSafe,price,bias,isHealthy,isStaple,imagePath,tags,nutrients,count,protein,carbohydrate,fat,vitaminA,vitaminB12,vitaminC,vitaminD,iron,calcium,folate
+rice_white,Rice (White),Carb,TRUE,0,Favoured,TRUE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
+rice_brown,Brown Rice,Carb,TRUE,0,Unfavoured,TRUE,FALSE,,wholegrain,starch,0,1,0,0,0,0,0,0,0,0,0
 roti,Wheat Roti,Carb,TRUE,0,Neutral,TRUE,FALSE,,flatbread,grain,0,1,0,0,0,0,0,0,0,0,0
-paratha,Paratha (home-style),Carb,TRUE,0,Neutral,FALSE,FALSE,,flatbread,fried,0,1,1,0,0,0,0,0,0,0,0
-pasta,Pasta (wheat),Carb,TRUE,0,Neutral,TRUE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
-quinoa,Quinoa,Carb,TRUE,0,Neutral,TRUE,FALSE,,pseudo-grain,protein-rich,1,1,0,0,0,0,0,1,0,0,0
-oats,Oats,Carb,TRUE,0,Neutral,TRUE,FALSE,,breakfast,fiber,0,1,0,0,0,0,0,0,0,0,0
-potato,Potato,Carb,TRUE,0,Neutral,FALSE,TRUE,,starchy,root,0,1,0,0,0,0,0,0,0,0,0
-sweet_potato,Sweet Potato,Carb,TRUE,0,Neutral,TRUE,FALSE,,root,vitaminA,0,1,0,1,0,0,0,0,0,0,0
-bread_sandwich,Bread (sliced),Carb,TRUE,0,Neutral,FALSE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
-chicken_breast,Chicken Breast,Protein,TRUE,0,Neutral,TRUE,FALSE,,meat,lean,1,0,0,0,1,0,0,0,0,0,0
-salmon,Salmon,Protein,FALSE,0,Neutral,TRUE,FALSE,,fish,omega3,1,0,1,0,1,0,0,0,0,0,0
-eggs,Eggs,Protein,TRUE,0,Neutral,TRUE,FALSE,,dairy-adjacent,versatile,1,0,1,0,1,0,0,0,0,0,0
+paratha,Paratha (home-style),Carb,TRUE,0,Favoured,FALSE,FALSE,,flatbread,fried,0,1,1,0,0,0,0,0,0,0,0
+pasta,Pasta (wheat),Carb,TRUE,0,Favoured,TRUE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
+quinoa,Quinoa,Carb,TRUE,0,Unfavoured,TRUE,FALSE,,pseudo-grain,protein-rich,1,1,0,0,0,0,0,1,0,0,0
+oats,Oats,Carb,TRUE,0,Unfavoured,TRUE,FALSE,,breakfast,fiber,0,1,0,0,0,0,0,0,0,0,0
+potato,Potato,Carb,FALSE,0,Neutral,FALSE,TRUE,,starchy,root,0,1,0,0,0,0,0,0,0,0,0
+sweet_potato,Sweet Potato,Carb,TRUE,0,Unfavoured,TRUE,FALSE,,root,vitaminA,0,1,0,1,0,0,0,0,0,0,0
+soup_base,Soup Base,Carb,TRUE,0,Favoured,TRUE,TRUE,,soup,,0,0,0,0,0,0,0,0,0,0,0
+bread_sandwich,Bread (sliced),Carb,FALSE,0,Favoured,FALSE,FALSE,,grain,starch,0,1,0,0,0,0,0,0,0,0,0
+beef_ground,Ground Beef,Protein,TRUE,0,Neutral,FALSE,FALSE,,meat,redmeat,0,1,0,0,0,0,0,0,0,0,0
+sausages,Sausages (Pork/Chicken),Protein,TRUE,0,Favoured,TRUE,FALSE,,meat,redmeat,0,1,0,0,0,0,0,0,0,0,0
+lamb,Lamb,Protein,TRUE,0,Neutral,TRUE,FALSE,,meat,redmeat,0,1,0,0,0,0,0,0,0,0,0
+pork,Pork,Protein,TRUE,0,Neutral,FALSE,FALSE,,meat,redmeat,0,1,0,0,0,0,0,0,0,0,0
+chicken_breast,Chicken Breast,Protein,TRUE,0,Favoured,TRUE,FALSE,,meat,lean,1,0,0,0,1,0,0,0,0,0,0
+salmon,Salmon,Protein,TRUE,0,Neutral,TRUE,FALSE,,fish,omega3,1,0,1,0,1,0,0,0,0,0,0
+eggs,Eggs,Protein,TRUE,0,Favoured,TRUE,FALSE,,dairy-adjacent,versatile,1,0,1,0,1,0,0,0,0,0,0
 paneer,Paneer,Protein,TRUE,0,Neutral,TRUE,FALSE,,dairy,vegetarian,1,0,1,0,0,0,0,0,1,0,0
-tofu,Tofu,Protein,TRUE,0,Neutral,TRUE,FALSE,,soy,vegetarian,1,0,0,0,0,0,0,0,0,0,0
+tofu,Tofu,Protein,TRUE,0,Unfavoured,TRUE,FALSE,,soy,vegetarian,1,0,0,0,0,0,0,0,0,0,0
 lentils,Lentils,Protein,TRUE,0,Neutral,TRUE,FALSE,,legume,fibre,1,0,0,0,0,0,0,1,0,1,0
-chickpeas,Chickpeas,Protein,TRUE,0,Neutral,TRUE,FALSE,,legume,falafel,1,0,0,0,0,0,0,1,0,1,0
+chickpeas,Chickpeas,Protein,TRUE,0,Unfavoured,TRUE,FALSE,,legume,falafel,1,0,0,0,0,0,0,1,0,1,0
 mackerel,Mackerel,Protein,FALSE,0,Neutral,TRUE,FALSE,,fish,omega3,1,0,1,0,1,0,0,0,0,0,0
-turkey,Turkey,Protein,TRUE,0,Neutral,TRUE,FALSE,,meat,lean,1,0,0,0,1,0,0,0,0,0,0
+turkey,Turkey,Protein,TRUE,0,Unfavoured,TRUE,FALSE,,meat,lean,1,0,0,0,1,0,0,0,0,0,0
 beans_red,Red Beans,Protein,TRUE,0,Neutral,TRUE,FALSE,,legume,iron,1,0,0,0,0,0,0,1,0,1,0
 spinach,Spinach,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,leafy,iron,0,0,0,1,0,0,0,1,0,1,0
 broccoli,Broccoli,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,cruciferous,vitC,0,0,0,0,0,1,0,0,0,0,0
-bell_pepper,Bell Pepper,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,capsicum,vitC,0,0,0,0,0,1,0,0,0,0,0
-cauliflower,Cauliflower,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,cruciferous,lowcal,0,0,0,0,0,0,0,0,0,0,0
+bell_pepper,Bell Pepper,Vegetable,TRUE,0,Favoured,TRUE,FALSE,,capsicum,vitC,0,0,0,0,0,1,0,0,0,0,0
+cauliflower,Cauliflower,Vegetable,TRUE,0,Favoured,TRUE,FALSE,,cruciferous,lowcal,0,0,0,0,0,0,0,0,0,0,0
 carrot,Carrot,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,root,vitaminA,0,0,0,1,0,0,0,0,0,0,0
 peas,Peas,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,legume-like,green,0,0,0,0,0,0,0,0,0,1,0
-zucchini,Zucchini,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,squash,light,0,0,0,0,0,0,0,0,0,0,0
-eggplant,Eggplant,Vegetable,FALSE,0,Neutral,TRUE,FALSE,,aubergine,nightshade,0,0,0,0,0,0,0,0,0,0,0
+zucchini,Zucchini,Vegetable,TRUE,0,Favoured,TRUE,FALSE,,squash,light,0,0,0,0,0,0,0,0,0,0,0
+eggplant,Eggplant,Vegetable,FALSE,0,Favoured,TRUE,FALSE,,aubergine,nightshade,0,0,0,0,0,0,0,0,0,0,0
 cucumber,Cucumber,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,salad,hydration,0,0,0,0,0,0,0,0,0,0,0
 beetroot,Beetroot,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,root,iron,0,0,0,0,0,0,0,1,0,0,0
-apple,Apple,Fruit,TRUE,0,Neutral,TRUE,FALSE,,pome,fiber,0,1,0,0,0,0,0,0,0,0,0
-banana,Banana,Fruit,TRUE,0,Neutral,TRUE,FALSE,,tropical,starch,0,1,0,0,0,0,0,0,0,0,0
-orange,Orange,Fruit,TRUE,0,Neutral,TRUE,FALSE,,citrus,vitC,0,1,0,0,0,0,0,0,0,0,0
-mango,Mango,Fruit,TRUE,0,Neutral,FALSE,FALSE,,tropical,sweet,0,1,0,0,0,0,0,0,0,0,0
-pomegranate,Pomegranate,Fruit,TRUE,0,Neutral,TRUE,FALSE,,antioxidant,seed,0,1,0,0,0,0,0,0,0,0,0
+apple,Apple,Fruit,TRUE,0,Favoured,TRUE,FALSE,,pome,fiber,0,1,0,0,0,0,0,0,0,0,0
+banana,Banana,Fruit,TRUE,0,Favoured,TRUE,FALSE,,tropical,starch,0,1,0,0,0,0,0,0,0,0,0
+orange,Orange,Fruit,TRUE,0,Favoured,TRUE,FALSE,,citrus,vitC,0,1,0,0,0,0,0,0,0,0,0
+mango,Mango,Fruit,TRUE,0,Unfavoured,FALSE,FALSE,,tropical,sweet,0,1,0,0,0,0,0,0,0,0,0
+pomegranate,Pomegranate,Fruit,TRUE,0,Unfavoured,TRUE,FALSE,,antioxidant,seed,0,1,0,0,0,0,0,0,0,0,0
 grapes,Grapes,Fruit,TRUE,0,Neutral,TRUE,FALSE,,vine,snack,0,1,0,0,0,0,0,0,0,0,0
 pear,Pear,Fruit,TRUE,0,Neutral,TRUE,FALSE,,pome,fiber,0,1,0,0,0,0,0,0,0,0,0
 olive_oil,Olive Oil,Other,TRUE,0,Neutral,TRUE,FALSE,,oil,fat,0,0,1,0,0,0,0,0,0,0,0
 butter,Butter,Other,FALSE,0,Neutral,FALSE,FALSE,,dairy-fat,spread,0,0,1,0,0,0,0,0,0,0,0
-yogurt,Yogurt,Other,TRUE,0,Neutral,TRUE,FALSE,,dairy,probiotic,1,0,1,0,0,0,0,0,1,0,0
-milk,Milk,Other,TRUE,0,Neutral,TRUE,FALSE,,dairy,calcium,1,0,1,0,0,0,0,0,1,0,0
+yogurt,Yogurt,Other,TRUE,0,Favoured,TRUE,FALSE,,dairy,probiotic,1,0,1,0,0,0,0,0,1,0,0
+milk,Milk,Other,TRUE,0,Favoured,TRUE,FALSE,,dairy,calcium,1,0,1,0,0,0,0,0,1,0,0
 cheese,Cheese,Other,FALSE,0,Neutral,FALSE,FALSE,,dairy,calcium,1,0,1,0,0,0,0,0,1,0,0
 garlic,Garlic,Other,FALSE,0,Neutral,TRUE,FALSE,,aroma,pungent,0,0,0,0,0,0,0,0,0,0,0
 ginger,Ginger,Other,TRUE,0,Neutral,TRUE,FALSE,,spice,warming,0,0,0,0,0,0,0,0,0,0,0
@@ -47,7 +52,7 @@ lemon,Lemon,Other,TRUE,0,Neutral,TRUE,FALSE,,citrus,vitC,0,0,0,0,0,1,0,0,0,0,0
 coriander,Coriander,Other,TRUE,0,Neutral,TRUE,FALSE,,herb,aromatic,0,0,0,0,0,0,0,0,0,0,0
 mint,Mint,Other,TRUE,0,Neutral,TRUE,FALSE,,herb,fresh,0,0,0,0,0,0,0,0,0,0,0
 almonds,Almonds,Other,TRUE,0,Neutral,TRUE,FALSE,,nuts,healthy-fat,0,0,1,0,0,0,0,0,1,0,0
-chia_seeds,Chia Seeds,Other,TRUE,0,Neutral,TRUE,FALSE,,seed,omega,0,0,1,0,0,0,0,0,1,0,0
+chia_seeds,Chia Seeds,Other,TRUE,0,Unfavoured,TRUE,FALSE,,seed,omega,0,0,1,0,0,0,0,0,1,0,0
 avocado,Avocado,Other,TRUE,0,Neutral,TRUE,FALSE,,fruit-like,fat,0,0,1,0,0,0,0,0,0,0,0
 nuts_mixed,Mixed Nuts,Other,TRUE,0,Neutral,TRUE,FALSE,,snack,fat,0,0,1,0,0,0,0,0,1,0,0
 toor_dal,Toor Dal,Protein,TRUE,0,Neutral,TRUE,FALSE,,legume,southindian,1,0,0,0,0,0,0,1,0,1,0
@@ -55,4 +60,4 @@ idli_batter,Idli/Dosa Batter,Carb,TRUE,0,Neutral,TRUE,FALSE,,fermented,grain,0,1
 spring_onion,Spring Onion,Vegetable,TRUE,0,Neutral,TRUE,FALSE,,allium,garnish,0,0,0,0,0,0,0,0,0,0,0
 tomato,Tomato,Other,TRUE,0,Neutral,TRUE,TRUE,,staple,acid,0,0,0,0,0,0,0,0,0,0,0
 onion,Onion,Other,FALSE,0,Neutral,FALSE,TRUE,,staple,allium,0,0,0,0,0,0,0,0,0,0,0
-chili,Chili,Other,FALSE,0,Unfavoured,FALSE,FALSE,,spice,hot,0,0,0,0,0,0,0,0,0,0,0
+chili,Chili,Other,FALSE,0,Neutral,FALSE,FALSE,,spice,hot,0,0,0,0,0,0,0,0,0,0,0
